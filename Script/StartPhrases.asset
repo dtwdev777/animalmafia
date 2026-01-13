@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a007c64690d1da54991030bfdbd257cf, type: 3}
+  m_Name: StartPhrases
+  m_EditorClassIdentifier: 
+  phrases:
+  - The sun sets over the city, but for some, the real work is just beginning. Trust
+    no one.
+  - Silence falls upon the streets. Behind closed doors, a deadly game is about to
+    unfold.
+  - The city of Sin is quiet tonight... but the shadows are moving. Will you survive
+    until dawn?
+  - The city of Sin is quiet tonight... but the shadows are moving. Will you survive
+    until dawn?
+  - Welcome to the game of shadows. Some will lead, some will follow, and some will
+    not see tomorrow.
+  - The stage is set, and the roles are assigned. Let the battle for the city begin.
+  - The city wakes up after a long silence. Roles are assigned, and the fate of everyone
+    is in your hands.
+  - There are those among you who know no mercy. We have already begun our hunt.
+  - The first morning has come. Citizens, start discussing before it gets too dark.

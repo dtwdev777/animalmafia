@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a007c64690d1da54991030bfdbd257cf, type: 3}
+  m_Name: LvDay
+  m_EditorClassIdentifier: 
+  phrases:
+  - "Saule ir uzl\u0113kusi, un ir pien\u0101cis laiks st\u0101ties pret\u012B paties\u012Bbai.
+    Paskaties apk\u0101rt \u2014 kur\u0161 tev melo?"
+  - "Ir pien\u0101cis r\u012Bts, bet gaiss ir auksts. Viens no m\u016Bsu kaimi\u0146iem
+    neiztur\u0113ja nakti."
+  - "Ielas ir t\u012Bras, bet nosl\u0113pums paliek. Kur\u0161 no mums ir aukstasin\u012Bgs
+    slepkava?"
+  - "Saull\u0113kts nes gaismu, bet tas nesp\u0113j nosl\u0113pt vainas apzi\u0146u
+    j\u016Bsu sej\u0101s. Laiks sarun\u0101m, pilso\u0146i."
+  - "Atveriet acis! Mafija ir kl\u0101t, sl\u0113pjas redzam\u0101 viet\u0101. S\u0101ksim
+    izmekl\u0113\u0161anu."

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a007c64690d1da54991030bfdbd257cf, type: 3}
+  m_Name: NightPhrases
+  m_EditorClassIdentifier: 
+  phrases:
+  - The sun sets, and a heavy silence falls over the city. The shadows are coming
+    alive.
+  - Darkness embraces the streets. Lock your doors and pray you're not the next target.
+  - The city falls asleep, but evil stays awake. Mafia, the night belongs to you.
+  - Stars are the only witnesses to the crimes about to be committed tonight.
+  - Night falls, and silence consumes the streets. Close your eyes, for the shadows
+    are no longer empty.
+  - The city goes to sleep, but evil never rests. Silence is your only companion
+    now.
+  - Darkness returns to claim its due. Hide your faces, citizens, and pray you see
+    the dawn.

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a007c64690d1da54991030bfdbd257cf, type: 3}
+  m_Name: DayPhrases
+  m_EditorClassIdentifier: 
+  phrases:
+  - "The sun is up, and it's time to face the truth. Look around \u2014 who is lying
+    to you?"
+  - Morning has come, but the air is cold. One of our neighbors didn't make it through
+    the night.
+  - The streets are clear, but the mystery remains. Who among us is a cold-blooded
+    killer?
+  - Sunrise brings light, but it can't hide the guilt on your faces. Time to talk,
+    citizens
+  - Open your eyes! The Mafia is here, hiding in plain sight. Let's start the investigation.
+  - The sun rises over the city, but the shadows have grown longer. It is time to
+    open your eyes and speak.
+  - "The night was restless. Citizens, look closely at each other \u2014 the killer
+    is still among you."
+  - 'Discussion begins. Remember: every word today could be someone''s last.'

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a007c64690d1da54991030bfdbd257cf, type: 3}
+  m_Name: LvNight
+  m_EditorClassIdentifier: 
+  phrases:
+  - "Saule noriet, un p\u0101r pils\u0113tu nolai\u017Eas smags klusums. \u0112nas
+    atdz\u012Bvojas."
+  - "Tumsa apskauj ielas. Aizsl\u0113dziet durvis un l\u016Bdzieties, lai neesat
+    n\u0101kamais m\u0113r\u0137is."
+  - "Pils\u0113ta aizmieg, bet \u013Caunums paliek nomod\u0101. Mafija, nakts pieder
+    tev."
+  - "Zvaigznes ir vien\u012Bg\u0101s aculiecinieces noziegumiem, kas tiks pastr\u0101d\u0101ti
+    \u0161ovakar."
+  - "Iest\u0101jas nakts, un ielas p\u0101r\u0146em klusums. Aizver acis, jo \u0113nas
+    vairs nav tuk\u0161as."
